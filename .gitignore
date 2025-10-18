@@ -1,0 +1,8 @@
+
+
+#Ignore insiders AI rules
+.github/instructions/codacy.instructions.md
+/vscode/
+/vscodium/
+.env
+.env.local
